@@ -8,12 +8,12 @@ O processo de configuração é feito conforme [descrito aqui](https://github.co
 
 O padrão adotado pelo checkout é de 4 linhas sendo elas capturadas em:
 
-| Valor esperado | posisão | Validação Requerida
+| Valor esperado | Posisão | Validação Requerida
 | ------ | ------ | ------ 
 | Logradouro (rua) | street_1 | Obrigatório 
 | Numero | street_2 | Obrigatório 
 | Bairro | street_3 | Obrigatório 
-| Complemento | street_4 | opcional 
+| Complemento | street_4 | Opcional 
 
 No checkout o consumidor irá ver os campos de endereço como rua, número, complemento e bairro, a alteração de posição das linhas de street é para facilitar a visualização dos dados, realizando um tratamento para a posição possivelmente nula do valor de endereço complemento.
 
