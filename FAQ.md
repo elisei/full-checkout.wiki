@@ -15,11 +15,11 @@ O padrão adotado pelo checkout é de 4 linhas sendo elas capturadas em:
 | Bairro | street_3 | Obrigatório 
 | Complemento | street_4 | Opcional 
 
-No checkout o consumidor irá ver os campos de endereço como rua, número, complemento e bairro, a alteração de posição das linhas de street é para facilitar a visualização dos dados, realizando um tratamento para a posição possivelmente nula do valor de endereço complemento.
+No checkout o consumidor verá os campos de endereço como: rua, número, complemento e bairro. A alteração de posição das linhas de street é para facilitar a visualização dos dados, realizando um tratamento para a posição possivelmente nula do valor de endereço complemento.
 
 ## A busca de endereço não funciona
 
-Verifique se possuí outros módulo que atue sobre o postcode
+Verifique se possui outros módulo que atue sobre o postcode
 
 
 ## Como personalizar o layout
