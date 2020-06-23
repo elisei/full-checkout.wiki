@@ -11,11 +11,11 @@ magento@moip.com.br
 
 ## Compatibilidades com temas e demais módulos
 
-Caso seja um módulo que na nossa avaliação seja caracterizado como abrangente será buscada uma solução adequada para esse problema.
+Caso seja um módulo que na nossa avaliação seja caracterizado como abrangente, será analisada uma solução adequada para esse problema.
 
 ## Demais problemas
 
-Iremos cadastrar desenvolvedores haptos a prestar suporte a qualquer usuário do módulo, essa será apenas uma indicação sem qualquer vínculo com O2TI Soluções Web.
+Iremos cadastrar desenvolvedores aptos a prestar suporte a qualquer usuário do módulo, essa será apenas uma indicação sem qualquer vínculo com O2TI Soluções Web.
 
 ## Você é um Dev e quer ofertar suporte?
 
