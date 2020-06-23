@@ -8,10 +8,10 @@ O processo de configuração é feito conforme [descrito aqui](https://github.co
 
 O padrão adotado pelo checkout é de 4 linhas sendo elas capturadas em:
 
-| Valor esperado | Posisão | Validação Requerida
+| Valor esperado | Posição | Validação Requerida
 | ------ | ------ | ------ 
 | Logradouro (rua) | street_1 | Obrigatório 
-| Numero | street_2 | Obrigatório 
+| Número | street_2 | Obrigatório 
 | Bairro | street_3 | Obrigatório 
 | Complemento | street_4 | Opcional 
 
