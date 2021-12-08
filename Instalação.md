@@ -89,6 +89,13 @@ E se seu site estiver em produção faça o deploy de conteúdo
 bin/magento setup:static:deploy
 ```
 
+## Temas não Less
+Se o tema da loja não é baseado em less, comumente sem dependência do tema Luma/Blank você tem que instalar também o módulo ThemeNotLessFullCheckout
+
+``` sh
+composer require o2ti/theme-not-less-full-checkout
+```
+
 ## Compatibilidades
 
 ### Magento 2.4.x - Tag's  100.1.*
