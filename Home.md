@@ -1,5 +1,5 @@
 # Bem-vind@ a Wiki!
-Para uso do módulo por favor siga os passos de nossa Wiki em ordem!
+Para uso do módulo por favor siga os passos de nossa Wiki!
 
 ## Como instalar
 - [Via Composer](wiki/Instalação#via-composer)
