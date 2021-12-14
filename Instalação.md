@@ -35,7 +35,7 @@ bin/magento setup:static:deploy
 ```
 ## Instalação Manual (upload de arquivos)
 
-> :warning: Esse módulo tem total dependência de outros módulo, por isso é recomendavel fazer a instalação via composer. No entanto se preferir você fazer a instalação dos demais módulos via composer e então usar instalar esse módulo manualmente.
+> :warning: Esse módulo tem total dependência de outros módulo, por isso é recomendavel fazer a instalação via composer. No entanto se preferir você pode fazer a instalação dos demais módulos via composer ou até mesmo manual e então usar instalar esse módulo manualmente.
 
 > :warning: **Atenção**: esse módulo tem versões específicas para Magento 2.3.x e 2.4.x
 
